@@ -1,6 +1,6 @@
 # C++ Básico
 
-Projeto de estudante de **Estevão Freitas**, Técnico em Informática pela ETEC.
+Projeto feito na ETEC por **Estevão Freitas**, formado pela ETEC em Informática e Informática para Internet.
 
 ## O que tem aqui
 
