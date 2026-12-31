@@ -12,7 +12,7 @@ int main() {
     cout << "Digite sua nota (0 a 10): ";
     cin >> nota;
 
-    cout << "Ola, " << nome << "!" << endl;
+    cout << "Olá, " << nome << "!" << endl;
     if (nota >= 6) {
         cout << "Aprovado." << endl;
     } else {
